@@ -106,7 +106,7 @@
     "react-doctor": "^0.9.18",
     "react-dom": "19.3.0",
     "sherif": "1.13.0",
-    "tar": "7.5.22",
+    "tar": "8.0.0",
     "typescript": "~6.0.3",
     "vitest": "^5.0.5"
   },
